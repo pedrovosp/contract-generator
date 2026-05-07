@@ -1,0 +1,12 @@
+[
+    {
+        "id": "end_01",
+        "nome_exibicao": "Endereco Exemplo",
+        "logradouro": "Rua Exemplo",
+        "numero": "123",
+        "bairro": "Centro",
+        "cidade": "Cuiaba",
+        "estado": "MT",
+        "ativo": true
+    }
+]

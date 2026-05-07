@@ -1,0 +1,13 @@
+[
+    {
+        "id": "owner_01",
+        "nome": "Locador Exemplo",
+        "nacionalidade": "Brasileiro",
+        "estado_civil": "Solteiro",
+        "rg": "1234567",
+        "cpf": "12345678900",
+        "pix": "65999999999",
+        "ativo": true,
+        "padrao": true
+    }
+]

@@ -1,0 +1,11 @@
+.pytest_cache/
+.vscode/
+__pycache__/
+*.pyc
+
+Backup/
+output/
+Database/clientes.db
+
+app/repositories/addresses.json
+app/repositories/owners.json
